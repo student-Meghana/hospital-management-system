@@ -1,0 +1,185 @@
+{
+  "users": [
+    {
+      "id": "admin-1",
+      "email": "admin@hospital.com",
+      "role": "admin",
+      "name": "System Administrator",
+      "phone": "+1 (555) 019-2831",
+      "createdAt": "2026-05-30T14:55:20.689Z"
+    },
+    {
+      "id": "doc-1",
+      "email": "sarah.connor@hospital.com",
+      "role": "doctor",
+      "name": "Dr. Sarah Connor",
+      "phone": "+1 (555) 014-9988",
+      "createdAt": "2026-05-30T14:55:20.690Z"
+    },
+    {
+      "id": "doc-2",
+      "email": "robert.chen@hospital.com",
+      "role": "doctor",
+      "name": "Dr. Robert Chen",
+      "phone": "+1 (555) 018-7722",
+      "createdAt": "2026-05-30T14:55:20.690Z"
+    },
+    {
+      "id": "doc-3",
+      "email": "emily.stone@hospital.com",
+      "role": "doctor",
+      "name": "Dr. Emily Stone",
+      "phone": "+1 (555) 012-3344",
+      "createdAt": "2026-05-30T14:55:20.690Z"
+    },
+    {
+      "id": "pat-1",
+      "email": "alice@gmail.com",
+      "role": "patient",
+      "name": "Alice Smith",
+      "phone": "+1 (555) 017-7755",
+      "createdAt": "2026-05-30T14:55:20.690Z"
+    },
+    {
+      "id": "pat-2",
+      "email": "bob@gmail.com",
+      "role": "patient",
+      "name": "Bob Johnson",
+      "phone": "+1 (555) 011-2233",
+      "createdAt": "2026-05-30T14:55:20.690Z"
+    }
+  ],
+  "passwords": {
+    "admin-1": "Admin123",
+    "doc-1": "Doctor123",
+    "doc-2": "Doctor123",
+    "doc-3": "Doctor123",
+    "pat-1": "Patient123",
+    "pat-2": "Patient123"
+  },
+  "patients": [
+    {
+      "userId": "pat-1",
+      "gender": "Female",
+      "dateOfBirth": "1992-04-12",
+      "bloodGroup": "O+",
+      "allergies": [
+        "Penicillin",
+        "Peanuts"
+      ],
+      "medicalHistory": [
+        "None"
+      ]
+    },
+    {
+      "userId": "pat-2",
+      "gender": "Male",
+      "dateOfBirth": "1985-11-23",
+      "bloodGroup": "A-",
+      "allergies": [
+        "Sulfa drugs"
+      ],
+      "medicalHistory": [
+        "Hypertension"
+      ]
+    }
+  ],
+  "doctors": [
+    {
+      "userId": "doc-1",
+      "specialization": "Cardiology",
+      "experienceYears": 12,
+      "qualification": "MD, FACC",
+      "consultationFee": 150,
+      "availableDays": [
+        "Monday",
+        "Wednesday",
+        "Friday"
+      ],
+      "availableHours": "09:00 AM - 01:00 PM",
+      "bio": "Expert cardiologist specializing in non-invasive imaging, heart failure management, and preventive cardiovascular care.",
+      "rating": 4.9
+    },
+    {
+      "userId": "doc-2",
+      "specialization": "Pediatrics",
+      "experienceYears": 8,
+      "qualification": "MD, FAAP",
+      "consultationFee": 120,
+      "availableDays": [
+        "Tuesday",
+        "Thursday"
+      ],
+      "availableHours": "10:00 AM - 04:00 PM",
+      "bio": "Dedicated pediatrician with a passion for childhood development, immunizations, and pediatric asthma management.",
+      "rating": 4.8
+    },
+    {
+      "userId": "doc-3",
+      "specialization": "Dermatology",
+      "experienceYears": 15,
+      "qualification": "MD, FAAD",
+      "consultationFee": 180,
+      "availableDays": [
+        "Monday",
+        "Tuesday",
+        "Thursday"
+      ],
+      "availableHours": "01:00 PM - 05:00 PM",
+      "bio": "Board-certified dermatologist specializing in medical, surgical, and cosmetic dermatology, skin cancer screenings, and clinical acne therapies.",
+      "rating": 5
+    }
+  ],
+  "appointments": [
+    {
+      "id": "apt-1",
+      "patientId": "pat-1",
+      "patientName": "Alice Smith",
+      "doctorId": "doc-1",
+      "doctorName": "Dr. Sarah Connor",
+      "doctorSpecialization": "Cardiology",
+      "date": "2026-06-03",
+      "timeSlot": "10:00 AM",
+      "status": "cancelled",
+      "symptoms": "Unusual cardiac palpitations over the last 3 days after cardiovascular exercise.",
+      "type": "First Visit",
+      "createdAt": "2026-05-30T14:55:20.690Z"
+    },
+    {
+      "id": "apt-2",
+      "patientId": "pat-2",
+      "patientName": "Bob Johnson",
+      "doctorId": "doc-2",
+      "doctorName": "Dr. Robert Chen",
+      "doctorSpecialization": "Pediatrics",
+      "date": "2026-05-25",
+      "timeSlot": "02:00 PM",
+      "status": "completed",
+      "symptoms": "Routine health checkup for annual child-wellness assessment.",
+      "type": "Routine Checkup",
+      "notes": "Patient is healthy. Advised regular exercises and healthy vitamin diet.",
+      "createdAt": "2026-05-30T14:55:20.690Z"
+    }
+  ],
+  "prescriptions": [
+    {
+      "id": "rx-1",
+      "appointmentId": "apt-2",
+      "patientId": "pat-2",
+      "patientName": "Bob Johnson",
+      "doctorId": "doc-2",
+      "doctorName": "Dr. Robert Chen",
+      "date": "2026-05-25",
+      "diagnosis": "General Wellness Checklist",
+      "medicines": [
+        {
+          "name": "Multivitamin Gummies",
+          "dosage": "1 gummy",
+          "frequency": "Once a day",
+          "duration": "30 days"
+        }
+      ],
+      "advice": "Drink plenty of water and maintain 8 hours of sleep cycle."
+    }
+  ]
+}

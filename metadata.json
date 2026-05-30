@@ -1,0 +1,6 @@
+{
+  "name": "Hospital Management System",
+  "description": "Full-stack hospital management application with role-based JWT authentication for Admins, Doctors, and Patients to manage appointments and write prescriptions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
